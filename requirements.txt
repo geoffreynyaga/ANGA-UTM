@@ -15,7 +15,7 @@ coverage==7.13.5
 crispy-tailwind==1.0.3
 cryptography==50.0.2
 cssbeautifier==1.15.4
-Django==6.0.9
+Django==6.0.11
 django-bootstrap-datepicker-plus==6.0.0
 django-bootstrap-static==5.3.3
 django-bootstrap3==26.1
